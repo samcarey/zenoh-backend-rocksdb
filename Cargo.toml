@@ -17,11 +17,11 @@ version = "1.6.1"
 repository = "https://github.com/eclipse-zenoh/zenoh-backend-rocksdb"
 homepage = "http://zenoh.io"
 authors = [
-  "kydos <angelo@icorsaro.net>",
-  "Julien Enoch <julien@enoch.fr>",
-  "Olivier Hécart <olivier.hecart@zettascale.tech>",
-  "Luca Cominardi <luca.cominardi@zettascale.tech>",
-  "Sreeja Nair <sreeja.nair@zettascale.tech>",
+    "kydos <angelo@icorsaro.net>",
+    "Julien Enoch <julien@enoch.fr>",
+    "Olivier Hécart <olivier.hecart@zettascale.tech>",
+    "Luca Cominardi <luca.cominardi@zettascale.tech>",
+    "Sreeja Nair <sreeja.nair@zettascale.tech>",
 ]
 edition = "2021"
 license = "EPL-2.0 OR Apache-2.0"
@@ -41,23 +41,23 @@ default = ["dynamic_plugin"]
 async-trait = "0.1.66"
 git-version = "0.3.5"
 lazy_static = "1.4.0"
-rocksdb = "0.23.0"
+rocksdb = "0.24.0"
 serde_json = "1.0.114"
 tokio = { version = "1.35.1", default-features = false } # Default features are disabled due to some crates' requirements
 tracing = "0.1"
 uhlc = "0.7.0"
 zenoh = { features = [
-  "unstable",
-  "internal",
-  "plugins",
-], version = "1.6.1", git = "https://github.com/eclipse-zenoh/zenoh.git" , branch = "main" }
+    "unstable",
+    "internal",
+    "plugins",
+], version = "1.6.1", git = "https://github.com/samcarey/zenoh.git", branch = "update-rocksdb-0.24" }
 
-zenoh_backend_traits = { version = "1.6.1", git = "https://github.com/eclipse-zenoh/zenoh.git" , branch = "main" }
-zenoh-plugin-trait = { version = "1.6.1", git = "https://github.com/eclipse-zenoh/zenoh.git" , branch = "main" }
-zenoh-ext = { version = "1.6.1", git = "https://github.com/eclipse-zenoh/zenoh.git" , branch = "main" }
-zenoh-pinned-deps-1-75 = { version = "1.6.1", git = "https://github.com/eclipse-zenoh/zenoh.git" , branch = "main" }
-zenoh-util = { version = "1.6.1", git = "https://github.com/eclipse-zenoh/zenoh.git" , branch = "main" }
-librocksdb-sys = "=0.17.1"
+zenoh_backend_traits = { version = "1.6.1", git = "https://github.com/samcarey/zenoh.git", branch = "update-rocksdb-0.24" }
+zenoh-plugin-trait = { version = "1.6.1", git = "https://github.com/samcarey/zenoh.git", branch = "update-rocksdb-0.24" }
+zenoh-ext = { version = "1.6.1", git = "https://github.com/samcarey/zenoh.git", branch = "update-rocksdb-0.24" }
+zenoh-pinned-deps-1-75 = { version = "1.6.1", git = "https://github.com/samcarey/zenoh.git", branch = "update-rocksdb-0.24" }
+zenoh-util = { version = "1.6.1", git = "https://github.com/samcarey/zenoh.git", branch = "update-rocksdb-0.24" }
+librocksdb-sys = "0.17.3"
 
 
 [build-dependencies]
